@@ -9,20 +9,24 @@ This tutorial will show you how to use Microsoft Azure's ML studio to perform K-
 ## **Tutorial Overview**
 
 In this tutorial you will
-### Preprocess
+
+## Preprocess data
 Clean the dataset
 Conduct data exploration and visualization
 Understand feature correlation 
 
-## Develop and Train
+## Develop and Train a model
 Build and train a K-means model with an arbitrary K
 Use Sweep Clustering to find the best parameter for K
 
-## Visualize
+## Visualize your results
 Vizualize your clusters
 View the data
 
-## Deploy
+## Deploy the model
 (Matt)
 
+# **The Dataset**
+
+Enter description here...
 
