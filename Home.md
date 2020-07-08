@@ -1,16 +1,28 @@
-Welcome to the AzureClusterTutorial wiki!
+Welcome to Team College's Azure Cluster Tutorial.
 
-Check out our Tutorial here!
+## **Tutorial Introduction**
 
-# **Text1**
-## _Text2_
-![test](https://user-images.githubusercontent.com/63417608/86843061-09b7c800-c074-11ea-8d79-9de1a1439c7a.png)
+Curious about your customers?  Looking for a way to create sophisticated segments to help you to create more personalized experiences?  Microsoft Azure's Machine Learning Studio enables the end to end building, training, tuning, and deploying machine learning models.
 
-new image:
-<a href="url"><img src="https://user-images.githubusercontent.com/63417608/86843061-09b7c800-c074-11ea-8d79-9de1a1439c7a.png" height="100" width="1250" ></a>
+This tutorial will show you how to use Microsoft Azure's ML studio to perform K-means clustering on a file of jewelry store customers to create segments based on Age, Income, Savings, and a SpendScore.
 
-* bullet1 
-* > bullet 4 indent
-1. bullet2
-2. bullet3
+## **Tutorial Overview**
+
+In this tutorial you will
+### Preprocess
+Clean the dataset
+Conduct data exploration and visualization
+Understand feature correlation 
+
+## Develop and Train
+Build and train a K-means model with an arbitrary K
+Use Sweep Clustering to find the best parameter for K
+
+## Visualize
+Vizualize your clusters
+View the data
+
+## Deploy
+(Matt)
+
 
