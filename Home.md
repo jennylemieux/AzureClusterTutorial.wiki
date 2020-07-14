@@ -38,3 +38,11 @@ View the data
 
 The dataset is a simple set of 517 records that contain an Index, Age, Income, SpendingScore, and Savings amount.  There are a few pieces of missing data so that you can try out some cleaning techniques.
 
+# **The Tutorial - Here We GO!**
+
+Login
+Open the link (https://studio.azureml.net/) and click on sign in, top left.
+
+
+     
+ 
