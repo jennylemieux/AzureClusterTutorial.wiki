@@ -8,6 +8,14 @@ This tutorial will show you how to use Microsoft Azure's ML studio to perform K-
 
 ## **Tutorial Overview**
 
+This tutorial describes how to use the K-Means Clustering module in Azure Machine Learning Studio (classic) to create an untrained K-means clustering model.
+
+K-means is one of the simplest and the best known unsupervised learning algorithms, and can be used for a variety of machine learning tasks, such as detecting abnormal data, clustering of text documents, and analysis of a dataset prior to using other classification or regression methods. To create a clustering model, you add this module to your experiment, connect a dataset, and set parameters such as the number of clusters you expect, the distance metric to use in creating the clusters, and so forth.
+
+After you have configured the module hyperparameters, connect the untrained model to the Train Clustering Model or the Sweep Clustering modules to train the model on the input data that you provide. Because the K-means algorithm is an unsupervised learning method, a label column is optional.
+If your data includes a label, you can use the label values to guide selection of the clusters and optimize the model.
+If your data has no label, the algorithm creates clusters representing possible categories, based solely on the data.
+
 In this tutorial you will
 
 ## Preprocess data
@@ -24,9 +32,9 @@ Vizualize your clusters
 View the data
 
 ## Deploy the model
-(Matt)
+
 
 # **The Dataset**
 
-Enter description here...
+The dataset is a simple set of 517 records that contain an Index, Age, Income, SpendingScore, and Savings amount.  There are a few pieces of missing data so that you can try out some cleaning techniques.
 
