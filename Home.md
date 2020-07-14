@@ -34,14 +34,14 @@ View the data
 ## Deploy the model
 
 
-# **The Dataset**
+## **The Dataset**
 
 The dataset is a simple set of 517 records that contain an Index, Age, Income, SpendingScore, and Savings amount.  There are a few pieces of missing data so that you can try out some cleaning techniques.
 
-# **The Tutorial - Here We GO!**
+## **The Tutorial... Here we go!**
+[PDF showing step by step instructions](https://github.com/jennylemieux/AzureClusterTutorial/issues/2)
 
-Login
-Open the link (https://studio.azureml.net/) and click on sign in, top left.
+
 
 
      
